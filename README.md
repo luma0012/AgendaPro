@@ -7,7 +7,7 @@
 
 ## Sobre o projeto
 
-A AgendaPro é um sistema web desenvolvido para facilitar o gerenciamento e a organização de contatos pessoais e profissionais, oferecendo uma interface intuitiva e recursos de administração.
+O AgendaPro é um sistema web desenvolvido para facilitar o gerenciamento e a organização de contatos pessoais e profissionais. A aplicação oferece uma interface intuitiva, recursos de gerenciamento de usuários e ferramentas de administração.
 
 ## Funcionalidades implementadas
 
@@ -19,13 +19,15 @@ A AgendaPro é um sistema web desenvolvido para facilitar o gerenciamento e a or
 - Organização dos contatos por categorias: Pessoal, Trabalho e Outros.
 - Inclusão de fotos e informações dos contatos.
 - Dashboard com informações gerais do sistema.
+- Gerenciamento de perfil.
 - Interface personalizada e responsiva.
 
 ## Tecnologias utilizadas
 
-- PHP 8.4
-- Laravel 13
-- MySQL
+- **PHP:** 8.4.27
+- **Laravel:** 12.74.0
+- **Composer:** 2.11.2
+- **MySQL**
 - HTML
 - CSS
 - JavaScript
@@ -38,7 +40,7 @@ A AgendaPro é um sistema web desenvolvido para facilitar o gerenciamento e a or
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/luma0012/AgendaPro.git
 ```
 
 ### 2. Entrar na pasta do projeto
@@ -55,13 +57,13 @@ composer install
 
 ### 4. Configurar o ambiente
 
-No Windows PowerShell:
+No Windows PowerShell, execute:
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Configure o arquivo `.env` com os dados do seu banco de dados MySQL.
+Configure o arquivo `.env` com os dados de conexão do banco de dados MySQL.
 
 ### 5. Gerar a chave da aplicação
 
@@ -97,4 +99,4 @@ Acesse o endereço indicado no terminal para utilizar a aplicação.
 
 ---
 
-**Projeto AgendaPro — Desenvolvido com Laravel e MySQL.**
+**Projeto AgendaPro — Desenvolvido com Laravel 12 e MySQL.**
