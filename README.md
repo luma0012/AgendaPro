@@ -1,8 +1,8 @@
 # AgendaPro
 
-## Identificação da aluna
+## Minha identificação
 
-- **Nome:** Luma Silva
+- **Nome:** Luma Melo da Silva
 - **Número:** 31
 
 ## Sobre o projeto
