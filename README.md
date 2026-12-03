@@ -39,8 +39,10 @@ O AgendaPro é um sistema web desenvolvido para facilitar o gerenciamento e a or
 
 ### 1. Clonar o repositório
 
+Abra o terminal e execute:
+
 ```bash
-git clone https://github.com/luma0012/AgendaPro.git
+git clone https://github.com/luma0012/AgendaPro
 ```
 
 ### 2. Entrar na pasta do projeto
@@ -57,10 +59,18 @@ composer install
 
 ### 4. Configurar o ambiente
 
-No Windows PowerShell, execute:
+Crie uma cópia do arquivo `.env.example`, utilizando o comando correspondente ao seu sistema operacional.
+
+**Windows (PowerShell):**
 
 ```powershell
 Copy-Item .env.example .env
+```
+
+**Linux (Terminal):**
+
+```bash
+cp .env.example .env
 ```
 
 Configure o arquivo `.env` com os dados de conexão do banco de dados MySQL.
@@ -96,6 +106,12 @@ php artisan serve
 ```
 
 Acesse o endereço indicado no terminal para utilizar a aplicação.
+
+## Observações
+
+- É necessário ter PHP 8.4 ou superior, Composer, MySQL, Node.js e NPM instalados.
+- No Windows, o MySQL e o PHP podem ser utilizados por meio do XAMPP.
+- No Linux, é necessário ter o PHP, MySQL e demais dependências instalados e configurados no sistema.
 
 ---
 
